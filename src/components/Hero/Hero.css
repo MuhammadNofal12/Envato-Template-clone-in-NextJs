@@ -1,0 +1,172 @@
+/* =====================================
+   Hero Section
+===================================== */
+
+
+/* @font-face {
+  font-family: "HelveticaNeueLTStd_Roman";
+  src: url("https://landing.engotheme.com/html/fonts/HelveticaNeueLTStd-Roman.otf")
+    format("opentype");
+}
+
+@font-face {
+  font-family: "HelveticaNeueLTStd_Lt";
+  src: url("https://landing.engotheme.com/html/fonts/HelveticaNeueLTStd-Lt.otf")
+    format("opentype");
+} */
+
+.banner-content {
+  background: #1b1b1b url("/images/banner-top.jpg") no-repeat center top;
+  background-size: cover;
+
+  min-height: 920px;
+  width: 100%;
+
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  align-items: flex-start;
+
+  padding-top: 230px;
+  padding-bottom: 170px;
+}
+
+.banner-content .container-outer {
+  width: 1440px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.banner-content a:first-child {
+  display: inline-block;
+}
+
+.banner-content img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.banner-content h1 {
+  margin: 28px 0 40px;
+
+   font-family: inherit, sans-serif;
+  font-size: 30px;
+  line-height: 40px;
+  font-weight: 400;
+
+  color: #bfbfbf;
+
+  max-width: 900px;
+}
+
+.banner-content .explore-btn {
+  display: inline-block;
+
+  min-width: 200px;
+  height: 50px;
+  line-height: 50px;
+
+  text-align: center;
+  text-decoration: none;
+
+  border-radius: 50px;
+
+  font-size: 16px;
+  color: #fff;
+
+  background: linear-gradient(90deg, #c467f5, #53f3ff);
+
+  position: relative;
+  overflow: hidden;
+
+  transition: 0.3s;
+}
+
+.banner-content .explore-btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+
+  width: 50%;
+  height: 100%;
+
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0),
+    rgba(255, 255, 255, 0.35)
+  );
+
+  transform: skewX(-25deg);
+}
+
+.banner-content .explore-btn:hover::before {
+  left: 160%;
+  transition: 0.8s;
+}
+
+.banner-content .explore-btn::after {
+  content: "›";
+  font-size: 22px;
+  padding-left: 8px;
+  vertical-align: middle;
+}
+
+.banner-content .explore-btn:hover {
+  color: #fff;
+}
+
+/* =============================
+   Responsive
+============================= */
+
+@media (max-width: 1200px) {
+  .banner-content {
+    min-height: 800px;
+    padding-top: 190px;
+  }
+
+  .banner-content h1 {
+    font-size: 42px;
+    line-height: 56px;
+  }
+}
+
+@media (max-width: 992px) {
+  .banner-content {
+    min-height: 700px;
+    padding-top: 160px;
+  }
+
+  .banner-content h1 {
+    font-size: 36px;
+    line-height: 50px;
+  }
+}
+
+@media (max-width: 768px) {
+  .banner-content {
+    min-height: 600px;
+    padding-top: 120px;
+    text-align: center;
+  }
+
+  .banner-content h1 {
+    font-size: 28px;
+    line-height: 40px;
+    margin: 25px auto 35px;
+  }
+
+  .banner-content br {
+    display: none;
+  }
+
+  .banner-content img {
+    margin: 0 auto;
+  }
+}

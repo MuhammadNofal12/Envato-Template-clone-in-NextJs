@@ -1,0 +1,294 @@
+/* ===========================
+   Wrapper
+=========================== */
+
+.highlight-wrap {
+  background: #f6f6f6;
+}
+
+.highlight-bottom {
+  background: #f6f6f6;
+   /* background:#222; */
+  /* padding: 60px 0; */
+}
+
+.highlight-top {
+  padding-top: 171px;
+
+  background-image: url("https://landing.engotheme.com/html/ecome/assets/images/highlight-bg.jpg");
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: contain; 
+}
+
+/* ===========================
+   Cards
+=========================== */
+
+.highlight-inner {
+  padding-bottom: 120px;
+}
+
+/* .highlight-inner img {
+  width: 100%;
+  display: block;
+
+  border-radius: 21px;
+
+  border: 1px solid #eaeaea;
+
+  box-shadow: 0 6px 29px rgba(0, 0, 0, 0.03);
+} */
+.highlight-inner img{
+    width:100%;
+    height:auto;
+
+    border-radius:21px;
+    border:1px solid #eaeaea;
+
+    box-shadow:0 6px 29px 5px rgba(0,0,0,.03);
+}
+
+/* Only for the Quick View card */
+.small-card img {
+  width: 100%;
+  max-width: 380px;   /* Adjust this value as needed */
+  height: auto;
+  display: block;
+}
+
+.search-card {
+  margin-left: 90px;
+}
+
+.block-content.style1 {
+  text-align: left;
+}
+
+.block-content.style1 h4 {
+  position: relative;
+
+  margin: 0 0 29px;
+
+  padding-top: 49px;
+  padding-bottom: 26px;
+
+  font-family: "Inter", sans-serif;
+  font-size: 22px;
+  color: #333;
+}
+
+.block-content.style1 h4::before {
+  content: "";
+
+  position: absolute;
+  left: 0;
+  bottom: 0;
+
+  width: 80px;
+  height: 1px;
+
+  background: linear-gradient(
+    90deg,
+    #c467f5,
+    #53f3ff
+  );
+}
+
+.block-content.style1 p {
+  color: #999;
+  margin: 0;
+}
+
+/* ===========================
+   Utilities
+=========================== */
+
+.pl-200 {
+  padding-left: 200px;
+}
+
+.pt-310 {
+  padding-top: 310px;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media (max-width:1199px){
+
+.highlight-top{
+padding-top:60px;
+background:none;
+}
+
+.pl-200{
+padding-left:0;
+}
+
+.pt-310{
+padding-top:30px;
+}
+
+}
+
+@media(max-width:767px){
+
+.highlight-inner{
+padding-bottom:45px;
+}
+
+.block-content.style1 h4{
+
+padding-top:20px;
+padding-bottom:15px;
+margin-bottom:20px;
+
+font-size:20px;
+
+}
+
+}
+
+/*=================================
+   Highlight Bottom
+==================================*/
+
+/* .highlight-bottom {
+  padding-top: 40px;
+} */
+
+/* Columns */
+
+@media (min-width:1200px){
+
+.col-lg-5{
+float:left;
+width:41.666667%;
+}
+
+.col-lg-7{
+float:left;
+width:58.333333%;
+}
+
+}
+
+@media (min-width:992px){
+
+.col-md-5{
+float:left;
+width:41.666667%;
+}
+
+.col-md-7{
+float:left;
+width:58.333333%;
+}
+
+}
+
+@media (min-width:768px){
+
+.col-sm-5{
+float:left;
+width:41.666667%;
+}
+
+.col-sm-7{
+float:left;
+width:58.333333%;
+}
+
+}
+
+/* Float */
+
+.pull-right{
+float:right;
+}
+
+.clearfix::after{
+content:"";
+display:block;
+clear:both;
+}
+/* =================================
+   Card spacing
+================================= */
+
+.highlight-bottom .highlight-inner {
+  padding-bottom: 120px;
+}
+
+/* =================================
+   Same Card Style
+================================= */
+
+.highlight-bottom .highlight-inner img {
+  width: 100%;
+  height: auto;
+  display: block;
+
+  border-radius: 21px;
+  border: 1px solid #eaeaea;
+
+  box-shadow: 0 6px 29px rgba(0, 0, 0, 0.03);
+}
+
+/* =================================
+   Move Left Column Up
+================================= */
+
+.highlight-bottom .col-lg-5,
+.highlight-bottom .col-md-5,
+.highlight-bottom .col-sm-5 {
+  margin-top: -310px;
+}
+
+/* =================================
+   Vendor Decorative Background
+================================= */
+
+/* ===========================
+   Decorative Image
+=========================== */
+
+.vendor-decoration{
+    width:100%;
+    /* text-align:center; */
+    /* margin-top:80px; */
+}
+
+.vendor-decoration img{
+    width:100%;
+    max-width:420px;
+    height:auto;
+    display:inline-block;
+    margin-top:190px;
+}
+
+@media (max-width:1199px){
+
+.vendor-decoration{
+    margin-top:-30px;
+}
+
+.vendor-decoration img{
+    max-width:340px;
+}
+
+}
+
+@media (max-width:767px){
+
+.vendor-decoration{
+    margin-top:20px;
+}
+
+.vendor-decoration img{
+    max-width:240px;
+}
+
+}

@@ -1,0 +1,278 @@
+/* ===================================
+   Banner Footer
+=================================== */
+
+.banner-footer {
+  position: relative;
+
+  padding: 170px 0;
+
+  background: url("/images/demo/banner-footer.jpg") no-repeat center;
+  background-size: cover;
+  background-attachment: fixed;
+
+  text-align: center;
+
+  overflow: hidden;
+}
+
+/* Dark Overlay */
+
+.banner-footer::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    rgba(0, 0, 0, 0.8),
+    rgba(0, 0, 0, 0.4)
+  );
+
+  z-index: 1;
+}
+
+/* ===================================
+   Container
+=================================== */
+
+.container-outer {
+  width: 1440px;
+  max-width: 100%;
+
+  margin: 0 auto;
+
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+/* ===================================
+   Content
+=================================== */
+
+.banner-footer-inner {
+  position: relative;
+  z-index: 2;
+}
+
+.banner-footer p {
+  margin: 0 0 15px;
+
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  font-weight: 300;
+  letter-spacing: 0.03em;
+
+  color: #999;
+}
+
+.banner-footer h3 {
+  margin: 0 0 42px;
+
+  font-family: "Inter", sans-serif;
+  font-size: 40px;
+  font-weight: 300;
+  line-height: 1.25;
+
+  color: #fff;
+}
+
+/* ===================================
+   Button
+=================================== */
+
+.banner-btn {
+  position: relative;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  min-width: 240px;
+  height: 52px;
+
+  padding: 0 25px;
+
+  border-radius: 50px;
+
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+
+  background: linear-gradient(
+    90deg,
+    #c467f5,
+    #53f3ff
+  );
+
+  overflow: hidden;
+
+  transition: transform 0.3s ease;
+}
+
+.banner-btn:hover {
+  color: #fff;
+  text-decoration: none;
+
+  transform: translateY(-3px);
+}
+
+/* Shine Effect */
+
+.banner-btn::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: -100%;
+
+  width: 50%;
+  height: 100%;
+
+  background: linear-gradient(
+    to right,
+    rgba(255,255,255,0),
+    rgba(255,255,255,.35)
+  );
+
+  transform: skewX(-25deg);
+}
+
+.banner-btn:hover::before {
+  animation: shine .75s;
+}
+
+@keyframes shine {
+
+  100% {
+    left: 150%;
+  }
+
+}
+
+/* ===================================
+   Cart Icon
+=================================== */
+
+.cart-icon {
+  font-size: 24px;
+  line-height: 1;
+}
+
+/* ===================================
+   Animations
+=================================== */
+
+.animated {
+  animation-duration: 1s;
+  animation-fill-mode: both;
+}
+
+.fadeInDown {
+  animation-name: fadeInDown;
+}
+
+.fadeInLeft {
+  animation-name: fadeInLeft;
+}
+
+.fadeInUp {
+  animation-name: fadeInUp;
+}
+
+@keyframes fadeInDown {
+
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+@keyframes fadeInLeft {
+
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+}
+
+@keyframes fadeInUp {
+
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+/* ===================================
+   Tablet
+=================================== */
+
+@media (max-width: 1199px) {
+
+  .banner-footer {
+    padding: 120px 0;
+    background-attachment: scroll;
+  }
+
+  .banner-footer h3 {
+    font-size: 34px;
+  }
+
+}
+
+/* ===================================
+   Mobile
+=================================== */
+
+@media (max-width: 767px) {
+
+  .banner-footer {
+    padding: 90px 20px;
+  }
+
+  .banner-footer h3 {
+    font-size: 26px;
+    line-height: 1.35;
+  }
+
+  .banner-footer h3 br,
+  .banner-footer p br {
+    display: none;
+  }
+
+  .banner-footer p {
+    font-size: 16px;
+  }
+
+  .banner-btn {
+    min-width: 210px;
+    font-size: 15px;
+  }
+
+  .cart-icon {
+    font-size: 20px;
+  }
+
+}

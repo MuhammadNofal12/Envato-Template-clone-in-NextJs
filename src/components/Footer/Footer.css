@@ -1,0 +1,87 @@
+/* ===================================
+   Footer
+=================================== */
+
+.footer-bottom {
+  padding: 50px 0 56px;
+
+  text-align: center;
+
+  background: #fff;
+}
+
+/* Container */
+
+.container-outer {
+  width: 1440px;
+  max-width: 100%;
+
+  margin: 0 auto;
+
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+/* Footer Image */
+
+.footer-logo {
+  max-width: 100%;
+  height: auto;
+
+  display: inline-block;
+}
+
+/* ===================================
+   Animation
+=================================== */
+
+.animated {
+  animation-duration: 1s;
+  animation-fill-mode: both;
+}
+
+.fadeInUp {
+  animation-name: fadeInUp;
+}
+
+@keyframes fadeInUp {
+
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+/* ===================================
+   Tablet
+=================================== */
+
+@media (max-width: 1199px) {
+
+  .footer-bottom {
+    padding: 45px 0;
+  }
+
+}
+
+/* ===================================
+   Mobile
+=================================== */
+
+@media (max-width: 767px) {
+
+  .footer-bottom {
+    padding: 35px 15px;
+  }
+
+  .footer-logo {
+    width: 180px;
+  }
+
+}
